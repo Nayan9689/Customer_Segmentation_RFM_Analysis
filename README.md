@@ -1,5 +1,4 @@
-# Customer_Segmentation_RFM_Analysis
-Customer segmentation using RFM analysis with Python, Pandas and Power BI. Includes customer behaviour analysis, revenue contribution, retention strategies and proposed marketing budget allocation.
+
 # Customer Segmentation & RFM Analysis
 
 **Tools:** Python | Pandas | Power BI | DAX  
